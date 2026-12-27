@@ -1,0 +1,1 @@
+{"name":"pay-send-v2","version":"2.0.0","type":"module","scripts":{"admin":"node setup-admin.mjs"},"dependencies":{"firebase-admin":"^13.0.0"}}
